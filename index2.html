@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Table</title>
+    <style>
+       body{
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        table{
+            margin-left: auto;
+            margin-right: auto;
+        }
+        th{
+            padding: 10px 50px;
+            border: 1px solid grey;
+            font-size: 15px;
+        }
+        .tblHead{
+            background-color: #304674;
+            color: white;
+        }
+        .imageQuiz{
+            width: 500px;
+        }
+        .textColorQuiz{
+            color: blue;
+        }
+        .correctAns{
+            background-color: #80EF80;
+        }
+        .wrongAns{
+            background-color: #FF645C;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="textColorQuiz">My Quiz Table</h1>
+    <p>Instructions: Replace the placeholder questions and answers with your own quiz content. Use the table below to show questions, choices, correct answers, or scores.</p>
+
+    <img src="imageQuiz.png" alt="quiz image" class="imageQuiz">
+
+    <h1 class="textColorQuiz">Quiz Question Table</h1>
+<table>
+    <thead class="tblHead">
+        <tr>
+            <th rowspan="3">Q#</th>
+        </tr>
+        <tr>
+            <th colspan="2">Question</th>
+            <th colspan="3">Choices</th>
+            <th rowspan="2">Correct Answer</th>
+        </tr>
+        <tr>
+            <th>Category</th>
+            <th>Text</th>
+            <th>A</th>
+            <th>B</th>
+            <th>C</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>1</th>
+            <th rowspan="2">Math</th>
+            <th rowspan="2">What is 5 + 7</th>
+            <th class="wrongAns">11</th>
+            <th class="correctAns">12</th>
+            <th class="wrongAns">13</th>
+            <th rowspan="2">12</th>
+        </tr>
+        <tr>
+            <th>2</th>
+            <th class="wrongAns">8</th>
+            <th class="wrongAns">9</th>
+            <th class="wrongAns">10</th>
+        </tr>
+        <tr>
+            <th>3</th>
+            <th>Science</th>
+            <th>State of Water at 100C?</th>
+            <th colspan="3">Liquid/Gas/Solid</th>
+            <th>Gas</th>
+        </tr>
+        <tr>
+            <th>4</th>
+            <th>History</th>
+            <th>Who discovered America?</th>
+            <th class="wrongAns">Magellan</th>
+            <th class="correctAns">Columbus</th>
+            <th class="wrongAns">Da Vinci</th>
+            <th>Columbus</th>
+        </tr>
+        <tr>
+            <th>5</th>
+            <th>Literature</th>
+            <th>Who wrote the play Romeo and Juliet</th>
+            <th class="wrongAns">Charles Dickens</th>
+            <th class="correctAns">William Shakespeare</th>
+            <th class="wrongAns">Mark Twain</th>
+            <th>William Shakespeare</th>
+        </tr>
+        <tr>
+            <th>6</th>
+            <th>Geography</th>
+            <th>Which country is nicknamed the "Land of the Rising Sun"</th>
+            <th colspan="3">Japan/Korea/Philippines</th>
+            <th>Japan</th>
+        </tr>
+        <tr>
+            <th>7</th>
+            <th rowspan="2">Music</th>
+            <th rowspan="2">Which instrument has 88 keys?</th>
+            <th class="correctAns">Piano</th>
+            <th class="wrongAns">Harp</th>
+            <th class="wrongAns">Violin</th>
+            <th rowspan="2">Piano</th>
+        </tr>
+        <tr>
+            <th>8</th>
+            <th class="wrongAns">Guitar</th>
+            <th class="wrongAns">Keyboard</th>
+            <th class="wrongAns">Bass</th>
+        </tr>
+        <tr>
+            <th>9</th>
+            <th>Sports</th>
+            <th>Which of the following sports is known as the "king of sports"?</th>
+            <th class="wrongAns">Basketball</th>
+            <th class="correctAns">Football</th>
+            <th class="wrongAns">Volleyball</th>
+            <th>Football</th>
+        </tr>
+        <tr>
+            <th>10</th>
+            <th rowspan="2">Gadgets or Techs</th>
+            <th rowspan="2">What company developed iPhone?</th>
+            <th class="correctAns">Apple</th>
+            <th class="wrongAns">Microsoft</th>
+            <th class="wrongAns">Samsung</th>
+            <th rowspan="2">Apple</th>
+        </tr>
+        <tr>
+            <th>11</th>
+            <th class="wrongAns">Huawei</th>
+            <th class="wrongAns">Oppo</th>
+            <th class="wrongAns">Vivo</th>
+        </tr>
+        <tr>
+            <th>12</th>
+            <th>Sports</th>
+            <th>Which of the following is a form of money that only exists digitally?</th>
+            <th class="correctAns">Cryptocurrency</th>
+            <th class="wrongAns">Gold</th>
+            <th class="wrongAns">E-Wallet</th>
+            <th>Cryptocurrency</th>
+        </tr>
+        <tr>
+            <th>13</th>
+            <th>Painting</th>
+            <th>Who Painted Mona Lisa?</th>
+            <th class="wrongAns">Vincent van Gogh</th>
+            <th class="wrongAns">Pablo Picasso</th>
+            <th class="correctAns">Leonardo da Vinci</th>
+            <th>Leonardo da Vinci</th>
+        </tr>
+        <tr>
+            <th>14</th>
+            <th rowspan="2">General Knowledge</th>
+            <th rowspan="2">Which of these is considered one of the Seven Wonders of the World?</th>
+            <th class="wrongAns">Eiffel Tower</th>
+            <th class="correctAns">Great Wall of China</th>
+            <th class="wrongAns">Statue of Liberty</th>
+            <th rowspan="2">Great Wall of China</th>
+        </tr>
+        <tr>
+            <th>15</th>
+            <th class="wrongAns">Sydney Opera House</th>
+            <th class="wrongAns">Big Ben</th>
+            <th class="wrongAns">Burj Khalifa</th>
+        </tr>
+    </tbody>
+</table>
+</body>
+</html>
